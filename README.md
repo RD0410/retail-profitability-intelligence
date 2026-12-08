@@ -134,7 +134,3 @@ retail-profitability-intelligence/
 - The dataset lacks purchase cost drivers, experiment assignment, customer response and true impact measurement. The project uses descriptive analysis only.
 - Tableau officially documents Superstore as a sample dataset: [Tableau sample data](https://public.tableau.com/app/resources/sample-data) and [Tableau help](https://help.tableau.com/current/pro/desktop/en-us/find_good_datasets.htm).
 - For reproducibility, the downloader retrieves the CSV from [this public Superstore data copy](https://github.com/mohamednsafi/superstore-sales-analysis/blob/main/data/raw/Sample_Superstore.csv). Only data are referenced; this project's code and dashboard design were independently implemented.
-
-## Resume description (verify your familiarity before use)
-
-**Retail Profitability & Discount Analytics | SQL, Python, Tableau, Excel** — Developed a retail analytics case study using 9,994 Superstore order lines, built SQL-based regional/product margin analyses and dashboard-ready extracts, and created an interactive dashboard highlighting low-margin markets and discount-associated losses. Designed an assumption-based profit-recovery scenario to support business decision-making.
